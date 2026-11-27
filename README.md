@@ -3,6 +3,10 @@
 <!-- coderabbit-ai-generated-section:v1:53d611f3fd49ad2c13fa1348fe51118c5c182ae6881bc1f8fe0338ee1b227155 -->
 
 # Music Text Language: from your first notes to a finished song
+## By Anthony Matarazzo (c) 2026
+
+Example in WebAssembly: https://music-text.wish4.com/
+
 
 MTL is a Python program that reads a text song file and renders stereo WAV audio. You can enter a few notes and let it build a band, or specify each instrument, pattern, section and effect yourself.
 
